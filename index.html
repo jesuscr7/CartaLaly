@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Dalay❤️</title>
+
+    <style>
+        body {
+            background: url("fondo.jpg") no-repeat center center fixed;
+            background-size: cover;
+            font-family: "Segoe UI", Arial;
+            text-align: center;
+            padding: 30px;
+            color: #b3004d;
+            overflow-x: hidden;
+        }
+
+        /* Pantalla de bienvenida */
+        #intro {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #0a1a33;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 28px;
+            z-index: 9999;
+            animation: fadeIntro 2.5s forwards;
+        }
+
+        @keyframes fadeIntro {
+            0% { opacity: 1; }
+            80% { opacity: 1; }
+            100% { opacity: 0; visibility: hidden; }
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+            color: red;
+        }
+
+        .sub {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: red;
+        }
+
+        .foto {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 20px;
+            margin: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .timeline-card {
+            width: 60%;
+            background: rgba(255, 255, 255, 0.92);
+            padding: 25px;
+            border-radius: 18px;
+            margin: 40px auto;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+            font-size: 17px;
+            animation: fadeInUp 0.9s ease;
+            position: relative;
+        }
+
+        .left { margin-right: auto; margin-left: 5%; }
+        .right { margin-left: auto; margin-right: 5%; }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Corazoncito */
+        .corazon {
+            position: fixed;
+            top: -10px;
+            color: rgba(255, 0, 76, 0.35);
+            font-size: 20px;
+            animation: caer 4s linear infinite;
+            filter: blur(0.5px);
+        }
+
+        @keyframes caer {
+            from { transform: translateY(-10px); }
+            to { transform: translateY(110vh); }
+        }
+
+        .btn {
+            background: #b3004d;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .card-normal {
+            background: rgba(255, 255, 255, 0.94);
+            padding: 25px;
+            border-radius: 20px;
+            max-width: 600px;
+            margin: 40px auto;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+        }
+
+        /* Máquina de escribir */
+        #maquina {
+            margin-top: 40px;
+            font-size: 26px;
+            color: red;
+            min-height: 40px;
+            white-space: nowrap;
+        }
+
+        /* Mensaje final */
+        #mensaje-final {
+            display: none;
+            font-size: 22px;
+            margin-top: 40px;
+            color: white;
+            background: rgba(0,0,0,0.4);
+            padding: 15px;
+            border-radius: 12px;
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Intro -->
+    <div id="intro">Para Dalay ❤️<br>De alguien que te adora.</div>
+
+    <h1>Para mi novia Dalay ❤️</h1>
+    <p class="sub">Una carta muy a mi estilo.</p>
+
+    <!-- Máquina de escribir -->
+    <div id="maquina"></div>
+
+    <!-- FOTOS -->
+    <img src="foto1.jpg" class="foto">
+    <img src="foto2.jpg" class="foto">
+    <img src="foto3.jpg" class="foto">
+
+    <!-- TARJETAS -->
+    <div class="timeline-card left">
+        <h2>✨ Primera cita</h2>
+        <p>Ese día estaba nervioso pero feliz. Fue cuando realmente sentí que algo bonito estaba empezando.</p>
+    </div>
+
+    <div class="timeline-card right">
+        <h2>✨ Segunda cita</h2>
+        <p>Cada momento contigo se sentía ligero, natural… como si te conociera de siempre.</p>
+    </div>
+
+    <div class="timeline-card left">
+        <h2>✨ Momentos que nunca olvidaré</h2>
+        <p>Tus risas, tus miradas, y todas esas pequeñas cosas que hacen que me enamore más de ti.</p>
+    </div>
+
+    <!-- MÁS FOTOS -->
+    <img src="foto4.jpg" class="foto">
+    <img src="foto5.jpg" class="foto">
+    <img src="foto6.jpg" class="foto">
+
+    <!-- SECCIÓN NORMAL -->
+    <div class="card-normal">
+        <h2>Razones por las cuales te amo 💕</h2>
+        <ul style="text-align:left;">
+            <li>Tu sonrisa es mi lugar favorito.</li>
+            <li>Me haces sentir en casa.</li>
+            <li>Contigo todo es más bonito.</li>
+            <li>Me inspiras a mejorar cada día.</li>
+            <li>Te amo con todo lo que soy. ❤️</li>
+        </ul>
+    </div>
+
+    <!-- Mensaje final oculto -->
+    <div id="mensaje-final">
+        Si llegaste hasta aquí… solo quiero decirte que te amo más de lo que imaginas. ❤️
+    </div>
+
+    <!-- Botón sorpresa -->
+    <button class="btn" onclick="sorpresa()">Tócamelo ❤️</button>
+
+    <!-- SCRIPT -->
+    <script>
+        function sorpresa() {
+            alert("Eres la parte favorita de mis días. ❤️");
+        }
+
+        /* Máquina de escribir */
+        const texto = "Gracias por existir, Dalay ❤️";
+        let i = 0;
+
+        function escribir() {
+            if (i < texto.length) {
+                document.getElementById("maquina").innerHTML += texto.charAt(i);
+                i++;
+                setTimeout(escribir, 90);
+            }
+        }
+        setTimeout(escribir, 2500); // empieza después del intro
+
+        /* Corazones cayendo */
+        function crearCorazon() {
+            const corazon = document.createElement("div");
+            corazon.classList.add("corazon");
+            corazon.innerHTML = "❤️";
+            corazon.style.left = Math.random() * 100 + "vw";
+            corazon.style.fontSize = (20 + Math.random() * 20) + "px";
+            corazon.style.animationDuration = (3 + Math.random() * 3) + "s";
+            document.body.appendChild(corazon);
+            setTimeout(() => corazon.remove(), 6000);
+        }
+        setInterval(crearCorazon, 400);
+
+        /* Detectar final de página */
+        window.addEventListener("scroll", () => {
+            if ((window.innerHeight + window.scrollY) >= document.body.offsetHeight - 50) {
+                document.getElementById("mensaje-final").style.display = "block";
+            }
+        });
+    </script>
+
+</body>
+</html>
