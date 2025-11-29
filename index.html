@@ -137,6 +137,65 @@
             margin-left: auto;
             margin-right: auto;
         }
+
+        p {
+           text-align: justify;
+        }
+
+@keyframes shake {
+        0% { transform: translateX(0); }
+        25% { transform: translateX(-8px); }
+        50% { transform: translateX(8px); }
+        75% { transform: translateX(-8px); }
+        100% { transform: translateX(0); }
+    }
+
+    @keyframes heartbeat {
+        0% { transform: scale(1); }
+        25% { transform: scale(1.2); }
+        40% { transform: scale(0.95); }
+        60% { transform: scale(1.15); }
+        100% { transform: scale(1); }
+    }
+
+    .shake { animation: shake 0.4s ease; }
+    .latido { animation: heartbeat 0.8s ease infinite; }
+
+    .btn-opcion {
+        padding: 10px 15px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: 18px;
+        transition: 0.3s;
+        position: relative;
+    }
+
+    .btn-si {
+        background-color: green;
+        color: white;
+    }
+
+    .btn-no {
+        background-color: red;
+        color: white;
+        position: absolute;
+    }
+
+    #contenedorPregunta {
+        position: relative;
+        height: 180px;
+        margin-top: 20px;
+    }
+
+    #mensajeRespuesta {
+        font-size: 24px;
+        color: red;
+        font-weight: bold;
+        margin-top: 20px;
+        min-height: 30px;
+    }
+
     </style>
 </head>
 
@@ -146,7 +205,6 @@
     <div id="intro">Para Dalay ❤️<br>De alguien que te adora.</div>
 
     <h1>Para mi novia Dalay ❤️</h1>
-    <p class="sub">Una carta muy a mi estilo.</p>
 
     <!-- Máquina de escribir -->
     <div id="maquina"></div>
@@ -158,19 +216,28 @@
 
     <!-- TARJETAS -->
     <div class="timeline-card left">
-        <h2>✨ Primera cita</h2>
-        <p>Ese día estaba nervioso pero feliz. Fue cuando realmente sentí que algo bonito estaba empezando.</p>
+        <h2>✨ El inicio</h2>
+        <p style="text-align: justify;">Sé que conoces nuestra historia porque ya te la he contado desde mi perspectiva; este es un recordatorio para siempre tenerla presente. No olvido la primera vez que te hablé por Instagram: te respondí una historia de CF, y desde ahí empezó nuestra historia. Me comenzaste a hablar del proyecto en el que estabas, y la conversación fluyó de manera muy natural. Fue emocionante ver cómo me stalkeaste y se te escapó un "me gusta" en una de mis historias destacadas. Además, me contó un pajarito que preguntaste por mí, lo cual me hizo sentir que había oportunidad de que naciera algo más; sin embargo, hasta ese momento no estaba seguro.</p>
     </div>
 
     <div class="timeline-card right">
-        <h2>✨ Segunda cita</h2>
-        <p>Cada momento contigo se sentía ligero, natural… como si te conociera de siempre.</p>
+        <h2>✨ Primera Cita</h2>
+        <p style="text-align: justify;">La primera vez que salimos, recuerdo que te vi llegar con tu mejor amigo y me asusté. Mis pensamientos en ese momento fueron: “¿Y si es el novio?”﻿, “¿Y si también lo tengo que invitar a él?”﻿. Pero vi que se fue y me relajé, entendiendo que era solo una excusa. Cuando te vi, lo primero que pensé fue: “Awww, esta chiquita, me gusta”﻿. En la plática sí sentí química, pero aún no sabía de qué tipo, y me dio mucha pena que solo yo desayunara y tú nada. Al despedirnos y dejarte con Dany, me fui con sensaciones raras; no sabía qué tipo de “relación”﻿ íbamos a tener. En ese momento pensé que solo sería como amigos, pero vaya que me dejaste pensando.</p>
     </div>
 
     <div class="timeline-card left">
-        <h2>✨ Momentos que nunca olvidaré</h2>
-        <p>Tus risas, tus miradas, y todas esas pequeñas cosas que hacen que me enamore más de ti.</p>
+        <h2>¿Amigos?</h2>
+        <p style="text-align: justify;">En el momento en que me decías “corazón”﻿, haciendo referencia a lo de Puebla, yo como que te empecé a ver con otros ojos. Me empezó a gustar la idea de tirarte la onda; creo que fue allí cuando comenzamos a agarrar más confianza. Por eso, la segunda vez que salimos, me propuse arriesgarme un poquito más, y fue la vez que más nervioso me sentí por lo mismo.</p>
+        <p style="text-align: justify;">Recuerdo que fuimos a comer, pedimos lo mismo, y desde ahí tenía muchas ganas de empezar a ser cursi. Me aguanté, pero cuando fuimos al parque y te sentí cerca de mí, empecé a sentir la necesidad de tocar tus manos. Mi momento favorito fue cuando ya nos íbamos del parque y nos fuimos de la mano; en el taxi ir acurrucados es mi recuerdo más bonito.</p>
+        <p style="text-align: justify;">Te pido una inmensa disculpa por ese primer beso. En ese momento sentía que había la probabilidad de que tal vez no te hubiese gustado yo, o que sintieras que fui muy intenso, o mil cosas que pasaron por mi cabeza. Por eso me quise arriesgar: por si eso era el adiós, quería quedarme al menos con un beso de la mujer que me gustaba.</p>
     </div>
+
+    <div class="timeline-card right">
+        <h2>Quitando el freno</h2>
+        <p style="text-align: justify;">Guapo</p>
+    </div>
+
+  
 
     <!-- MÁS FOTOS -->
     <img src="foto4.jpg" class="foto">
@@ -178,6 +245,15 @@
     <img src="foto6.jpg" class="foto">
 
     <!-- SECCIÓN NORMAL -->
+    <div class="timeline-card left">
+        <h2>Quitando el freno</h2>
+        <p style="text-align: justify;">Guapo</p>
+    </div>
+    <div class="timeline-card right">
+        <h2>Quitando el freno</h2>
+        <p style="text-align: justify;">Guapo</p>
+    </div>
+
     <div class="card-normal">
         <h2>Razones por las cuales te amo 💕</h2>
         <ul style="text-align:left;">
@@ -189,53 +265,101 @@
         </ul>
     </div>
 
-    <!-- Mensaje final oculto -->
-    <div id="mensaje-final">
-        Si llegaste hasta aquí… solo quiero decirte que te amo más de lo que imaginas. ❤️
-    </div>
+<!-- Pregunta final -->
+<div id="pregunta-container" style="margin-top:60px; display:none; text-align:center; position:relative;">
 
-    <!-- Botón sorpresa -->
-    <button class="btn" onclick="sorpresa()">Tócamelo ❤️</button>
+    <h2 id="pregunta-text" style="color:#b3004d; font-size:28px;">¿Quieres ser mi novia?</h2>
 
-    <!-- SCRIPT -->
-    <script>
-        function sorpresa() {
-            alert("Eres la parte favorita de mis días. ❤️");
-        }
+    <button id="btn-si" class="btn" 
+        style="background:red; margin-right:10px; transition:0.3s; position:relative;">
+        Sí ❤️
+    </button>
 
-        /* Máquina de escribir */
-        const texto = "Gracias por existir, Dalay ❤️";
-        let i = 0;
+    <button id="btn-no" class="btn" 
+        style="background:#dc3545; transition:0.3s; position:absolute;">
+        No 💔
+    </button>
 
-        function escribir() {
-            if (i < texto.length) {
-                document.getElementById("maquina").innerHTML += texto.charAt(i);
-                i++;
-                setTimeout(escribir, 90);
-            }
-        }
-        setTimeout(escribir, 2500); // empieza después del intro
+    <h3 id="respuesta" style="margin-top:20px; color:white;"></h3>
+</div>
 
-        /* Corazones cayendo */
-        function crearCorazon() {
-            const corazon = document.createElement("div");
-            corazon.classList.add("corazon");
-            corazon.innerHTML = "❤️";
-            corazon.style.left = Math.random() * 100 + "vw";
-            corazon.style.fontSize = (20 + Math.random() * 20) + "px";
-            corazon.style.animationDuration = (3 + Math.random() * 3) + "s";
-            document.body.appendChild(corazon);
-            setTimeout(() => corazon.remove(), 6000);
-        }
-        setInterval(crearCorazon, 400);
+<!-- Botón sorpresa original modificado -->
+<button id="pregunta-btn" class="btn" onclick="mostrarPregunta()">Pregunto ❤️</button>
 
-        /* Detectar final de página */
-        window.addEventListener("scroll", () => {
-            if ((window.innerHeight + window.scrollY) >= document.body.offsetHeight - 50) {
-                document.getElementById("mensaje-final").style.display = "block";
-            }
-        });
-    </script>
 
-</body>
-</html>
+<style>
+    @keyframes shake {
+        0% { transform: translateX(0); }
+        25% { transform: translateX(-8px); }
+        50% { transform: translateX(8px); }
+        75% { transform: translateX(-8px); }
+        100% { transform: translateX(0); }
+    }
+
+    .shake { animation: shake 0.3s ease; }
+</style>
+
+
+<!-- SCRIPT -->
+<script>
+
+function mostrarPregunta() {
+    document.getElementById("pregunta-container").style.display = "block";
+    document.getElementById("pregunta-btn").style.display = "none"; // quita el botón
+}
+
+let mensajesNo = [
+    "Ey, ese no era 😭",
+    "¿Segura? 👀",
+    "Te equivocaste…",
+    "Piénsalo tantito 🤏",
+    "Otra oportunidad 💕"
+];
+
+let indexNo = 0;
+
+const preguntaText = document.getElementById("pregunta-text");
+const respuesta = document.getElementById("respuesta");
+const btnNo = document.getElementById("btn-no");
+const btnSi = document.getElementById("btn-si");
+
+// CLICK EN SÍ ❤️
+btnSi.addEventListener("click", function() {
+
+    // Mensaje final rojo
+    respuesta.innerHTML = `<span style="color:red; font-size:26px;">Te amo ❤️ 30/11/25</span>`;
+
+    // Oculta botones al decir que sí
+    btnSi.style.display = "none";
+    btnNo.style.display = "none";
+
+    // Limpia mensaje de NO
+    preguntaText.innerHTML = "¿Quieres ser mi novia?";
+});
+
+// CLICK EN NO 💔 (animación chistosa)
+btnNo.addEventListener("click", function() {
+
+    preguntaText.innerHTML = `<span style="color:red;">${mensajesNo[indexNo]}</span>`;
+
+    indexNo = (indexNo + 1) % mensajesNo.length;
+
+    respuesta.innerHTML = "";
+
+    // Animación de shake
+    btnNo.classList.add("shake");
+    btnSi.classList.add("shake");
+
+    setTimeout(() => {
+        btnNo.classList.remove("shake");
+        btnSi.classList.remove("shake");
+    }, 300);
+
+    // Movimiento random del botón NO
+    const x = Math.random() * 200 - 100;
+    const y = Math.random() * 160 - 80;
+
+    btnNo.style.transform = `translate(${x}px, ${y}px)`;
+});
+
+</script>
